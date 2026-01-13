@@ -1,0 +1,133 @@
+#EXTM3U
+#EXTINF:-1,ABC (1080p)
+https://nl.utako.moe/abc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Animax (720p)
+https://nl.utako.moe/Animax/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,AT-X (1080p)
+https://nl.utako.moe/AT-X/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,BS 10 Premium (720p)
+https://nl.utako.moe/bs10_star/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,BS Asahi (960x540)
+https://nl.utako.moe/bsasahi/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,BS Fuji (960x540)
+https://nl.utako.moe/bsfuji/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,BS NTV (960x540)
+https://nl.utako.moe/bsntv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,BS TBS (960x540)
+https://nl.utako.moe/bstbs/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,BS TV Tokyo (960x540)
+https://nl.utako.moe/bstvtokyo/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,BS11 (960x540)
+https://nl.utako.moe/BS11/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Cartoon Network (720p)
+https://nl.utako.moe/cartoon_network/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Channel Ginga (960x540)
+https://nl.utako.moe/gingach/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Disney Channel (720p)
+https://nl.utako.moe/disneychan/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Dlife (720p)
+https://nl.utako.moe/dlife/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Entermei Tele (960x540)
+https://nl.utako.moe/entermei_tele/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Family Gekijyo (720p)
+https://nl.utako.moe/familygeki/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Fighting TV Samurai (720p)
+https://nl.utako.moe/fighting_tv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Fuji TV (720p)
+https://nl.utako.moe/Fuji_TV/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Fuji TV NEXT (960x540)
+https://nl.utako.moe/fuji_next/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Fuji TV ONE (960x540)
+https://nl.utako.moe/fuji_one/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Fuji TV TWO (720p)
+https://nl.utako.moe/fuji_two/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Gaora Sports (960x540)
+https://nl.utako.moe/gaora/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Golf Network (720p)
+https://nl.utako.moe/golf_network/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Green Channel (720p)
+https://nl.utako.moe/green/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Home Drama Channel (720p)
+https://nl.utako.moe/homedrama/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,JSport 1 (720p)
+https://nl.utako.moe/js1/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,JSport 2 (720p)
+https://nl.utako.moe/js2/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,JSport 3 (720p)
+https://nl.utako.moe/js3/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,JSport 4 (720p)
+https://nl.utako.moe/js4/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Kansai TV (720p)
+https://nl.utako.moe/kansaitv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Kayo Pops (720p)
+https://nl.utako.moe/kayopops/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,KBS (720p)
+https://nl.utako.moe/kbs/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Kids Staton (960x540)
+https://nl.utako.moe/kids_station/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,MBS (1080p)
+https://nl.utako.moe/mbs/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Mondo TV (960x540)
+https://nl.utako.moe/mondo/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,MTV (720p)
+https://nl.utako.moe/mtv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Music ON TV (960x540)
+https://nl.utako.moe/musicon/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Neco Channel (720p)
+https://nl.utako.moe/neco/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,NHK BS (720p)
+https://nl.utako.moe/NHK_BS/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,NHK BS4K (1080p)
+https://nl.utako.moe/bsp4k/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,NHK E (720p)
+https://nl.utako.moe/NHK_E/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,NHK G (1080p)
+https://nl.utako.moe/NHK_G/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Nihon Eiga Senmon (720p)
+https://nl.utako.moe/nihoneiga/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Nittele G+ (720p)
+https://nl.utako.moe/ntvgplus/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,NTV (720p)
+https://nl.utako.moe/Nippon_TV/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Sky A (720p)
+https://nl.utako.moe/skya/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Space Shower TV (960x540)
+https://nl.utako.moe/spaceshower/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Sport Live Plus (720p)
+https://nl.utako.moe/sport_live_plus/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,SUN (720p)
+https://nl.utako.moe/suntv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Tabi Channel (720p)
+https://nl.utako.moe/tabi/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,TBS (720p)
+https://nl.utako.moe/TBS/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,TBS Channel 1 (720p)
+https://nl.utako.moe/tbsch1/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,TBS Channel 2 (720p)
+https://nl.utako.moe/tbsch2/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,The Cinema (960x540)
+https://nl.utako.moe/the_cinema/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Toei Channel (720p)
+https://nl.utako.moe/toei/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,TOKYO MX1 (1080p)
+https://nl.utako.moe/Tokyo_MX1/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,TOKYO MX2 (720p)
+https://nl.utako.moe/Tokyo_MX2/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,TV Asahi (720p)
+https://nl.utako.moe/TV_Asahi/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,TV Asahi Channel 1 (720p)
+https://nl.utako.moe/ex_ch1/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,TV Asahi Channel 2 (720p)
+https://nl.utako.moe/ex_ch2/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,TV Osaka (720p)
+https://nl.utako.moe/tvo/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,TV Tokyo (720p)
+https://nl.utako.moe/TV_Tokyo/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,WOWOW Cinema (720p)
+https://nl.utako.moe/wcinema/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,WOWOW Live (720p)
+https://nl.utako.moe/wlive/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,WOWOW Prime (720p)
+https://nl.utako.moe/wprime/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,ytv (720p)
+https://nl.utako.moe/ytv/tracks-v1a1/mono.ts.m3u8
